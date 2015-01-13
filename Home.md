@@ -14,5 +14,5 @@ Welcome to the Twiddler3-Layout wiki!
 * [Reference Sheet](https://github.com/ivanwfr/Twiddler3-Layout/wiki/3.3-Tabspace-Reference-Sheet)
 
 _References:_
-
-[1. EkaTetra EkaPad](http://ekatetra.enetpress.com/)
+* [cswetenham/tabspace2.1](https://github.com/cswetenham/tabspace2.1) ... _Most recent Twiddler reference mapping start point_
+* [EkaTetra EkaPad](http://ekatetra.enetpress.com/) ... _Best related chorded-keyboard online documentation source I could find_
