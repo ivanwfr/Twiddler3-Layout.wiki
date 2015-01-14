@@ -10,4 +10,4 @@
 
 A drift towards MessagEase as an approach to a single layout spatial mnemonics :
 
-[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150114_5.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150114_5.png)
+[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150114_6.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-MessagEase_150114_6.png)
