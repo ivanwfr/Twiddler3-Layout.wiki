@@ -7,6 +7,8 @@ Welcome to the Twiddler3-Layout wiki!
 * [Mapping patterns](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.1-Mapping-Patterns)
 * [Mapping categories](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.2-Mapping-Categories)
 * [Cheat Sheet](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.3-Cheat-Sheet)
+* [All 3x3 Chords](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.4-All-3x3-Chords)
+
 
 [Documents](https://github.com/ivanwfr/Twiddler3-Layout/wiki/3-Documents)
 * [Guide](https://github.com/ivanwfr/Twiddler3-Layout/wiki/3.1-TabSpace-Guide)
