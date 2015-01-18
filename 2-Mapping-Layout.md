@@ -17,4 +17,4 @@ Letters and Numbers chords list:
 
 A drift towards MessagEase as an approach to using a single layout spatial mnemonics for both the Twiddler and the onscreen keyboard:
 
-[![MessagEase Layout](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150117.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150117.png)
+[![MessagEase Layout](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150118.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150118.png)
