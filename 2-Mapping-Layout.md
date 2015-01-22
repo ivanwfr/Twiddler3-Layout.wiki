@@ -1,12 +1,13 @@
 [<<< Home](https://github.com/ivanwfr/Twiddler3-Layout/wiki)
 
-* [Mapping patterns](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.4-Mapping-Patterns)
-
-* [Mapping categories](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.3-Mapping-Categories)
 
 * [Cheat Sheet](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.1-Cheat-Sheet)
 
 * [All 3x3 Chords](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.2-All-3x3-Chords)
+
+* [Mapping categories](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.3-Mapping-Categories)
+
+* [Mapping patterns](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2.4-Mapping-Patterns)
 
 ***
 
