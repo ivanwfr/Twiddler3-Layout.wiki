@@ -1,1 +1,1 @@
-_TODO: add alternate mappings_
+_TODO: comment on alternate mapping choices_
