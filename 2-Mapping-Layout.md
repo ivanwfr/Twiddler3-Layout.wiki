@@ -10,6 +10,6 @@ Letters and Numbers chords list:
 [![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)
 
 ***
-A drift towards [MessagEase](exideas.com)
+A drift towards [MessagEase](http://exideas.com)
  as an approach to using a single layout spatial mnemonics for both the Twiddler and the onscreen keyboard:
 [![MessagEase Layout](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150122.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150122.png)
