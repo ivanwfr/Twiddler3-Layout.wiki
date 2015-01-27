@@ -1,6 +1,7 @@
 Welcome to the Twiddler3-Layout wiki!
 
-
+_[Related gh-pages](http://ivanwfr.github.io/Twiddler3-Layout/) (WIP) contains detailed explanations of the principles illustrated in the wiki._
+ 
 [Settling for the best chording scheme](https://github.com/ivanwfr/Twiddler3-Layout/wiki/1-Chording-scheme)
 
 [Mapping Layout](https://github.com/ivanwfr/Twiddler3-Layout/wiki/2-Mapping-Layout)
