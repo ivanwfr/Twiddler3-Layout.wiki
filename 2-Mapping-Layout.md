@@ -7,9 +7,9 @@
 
 ***
 Letters and Numbers chords list:
-[![TabSpace_Sheet](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/Letters-Numbers-TabSpace_150113.png)
+[![TabSpace_Sheet](http://ivanwfr.github.io/Twiddler3-Layout/images/Letters-Numbers-TabSpace.png)](http://ivanwfr.github.io/Twiddler3-Layout/images/Letters-Numbers-TabSpace.png)
 
 ***
 A drift towards [MessagEase](http://exideas.com)
  as an approach to using a single layout spatial mnemonics for both the Twiddler and the onscreen keyboard:
-[![MessagEase Layout](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150122.png)](http://ivanw.pagesperso-orange.fr/TWIDDLER/MessagEase_Layout_150122.png)
+[![MessagEase Layout](http://ivanwfr.github.io/Twiddler3-Layout/images/MessagEase_Layout.png)](http://ivanwfr.github.io/Twiddler3-Layout/images/MessagEase_Layout.png)
