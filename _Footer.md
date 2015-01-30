@@ -1,1 +1,1 @@
-_TODO: comment on alternate mapping choices_
+[GitHub Pages](http://ivanwfr.github.io/Twiddler3-Layout/)
