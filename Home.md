@@ -17,4 +17,4 @@ _[Related gh-pages](http://ivanwfr.github.io/Twiddler3-Layout/) (WIP) contains d
 
 _References:_
 * [cswetenham/tabspace2.1](https://github.com/cswetenham/tabspace2.1) ... _Most recent Twiddler reference mapping start point_
-* [EkaTetra EkaPad](http://ekatetra.enetpress.com/) ... _Best related chorded-keyboard online documentation source I could find_
+* [EkaTetra EkaPad](http://ekatetra.enetpress.com/) ... _Best chorded-keyboard related documentation I could find_
